@@ -28,6 +28,8 @@
 
 **Resultado esperado:** 400 — Email inválido
 
+![Login email inválido](https://raw.githubusercontent.com/victorsampaio12/FamilyCare/main/docs/imgs/login-email-invalido.png)
+
 ---
 
 ### CT02 — Partição P2: Senha ausente
@@ -40,6 +42,8 @@
 ```
 
 **Resultado esperado:** 400 — Senha obrigatória
+
+![Login senha ausente](https://raw.githubusercontent.com/victorsampaio12/FamilyCare/main/docs/imgs/login-senha-ausente.png)
 
 ---
 
@@ -54,6 +58,8 @@
 
 **Resultado esperado:** 401 — Credenciais inválidas
 
+![Login credenciais erradas](https://raw.githubusercontent.com/victorsampaio12/FamilyCare/main/docs/imgs/login-credenciais-erradas.png)
+
 ---
 
 ### CT04 — Partição P4: Credenciais válidas
@@ -66,3 +72,5 @@
 ```
 
 **Resultado esperado:** 200 — Login realizado com sucesso
+
+![Login sucesso](https://raw.githubusercontent.com/victorsampaio12/FamilyCare/main/docs/imgs/login-sucesso.png)
