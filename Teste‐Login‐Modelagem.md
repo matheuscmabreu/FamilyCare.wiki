@@ -11,7 +11,7 @@
 | Índice | Partição | Descrição | Resultado Esperado |
 |--------|----------|-----------|-------------------|
 | P1 | Email inválido | Email sem @ ou vazio | 400 — Email inválido |
-| P2 | Senha ausente | Campo senha vazio ou não enviado | 400 — Senha obrigatória |
+| P2 | Senha ausente | Campo senha vazio | 400 — Senha obrigatória |
 | P3 | Credenciais incorretas | Email válido mas senha errada | 401 — Credenciais inválidas |
 | P4 | Credenciais válidas | Email e senha corretos e cadastrados | 200 — Login realizado com sucesso |
 
