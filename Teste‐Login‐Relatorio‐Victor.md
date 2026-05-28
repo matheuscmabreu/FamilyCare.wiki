@@ -29,7 +29,7 @@
 
 **Resultado esperado:** 400 — Senha obrigatória  
 **Resultado obtido:** 400 — Senha obrigatória  
-**Status:** ✅ Aprovado
+**Status:** Aprovado
 
 ![Login senha ausente](https://raw.githubusercontent.com/victorsampaio12/FamilyCare/main/login-senha-ausente.png)
 
@@ -39,7 +39,7 @@
 
 **Resultado esperado:** 401 — Credenciais inválidas  
 **Resultado obtido:** 401 — Credenciais inválidas  
-**Status:** ✅ Aprovado
+**Status:** Aprovado
 
 ![Login credenciais erradas](https://raw.githubusercontent.com/victorsampaio12/FamilyCare/main/login-credenciais-erradas.png)
 
@@ -49,7 +49,7 @@
 
 **Resultado esperado:** 200 — Login realizado com sucesso  
 **Resultado obtido:** 200 — Login realizado com sucesso  
-**Status:** ✅ Aprovado
+**Status:** Aprovado
 
 ![Login sucesso](https://raw.githubusercontent.com/victorsampaio12/FamilyCare/main/login-sucesso.png)
 
