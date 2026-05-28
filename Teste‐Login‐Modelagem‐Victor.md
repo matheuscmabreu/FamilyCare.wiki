@@ -28,7 +28,7 @@
 
 **Resultado esperado:** 400 — Email inválido
 
-![Login email inválido](https://raw.githubusercontent.com/victorsampaio12/FamilyCare/main/docs/imgs/login-email-invalido.png)
+![Login email inválido](https://raw.githubusercontent.com/victorsampaio12/FamilyCare/main/login-email-invalido.png)
 
 ---
 
@@ -43,7 +43,7 @@
 
 **Resultado esperado:** 400 — Senha obrigatória
 
-![Login senha ausente](https://raw.githubusercontent.com/victorsampaio12/FamilyCare/main/docs/imgs/login-senha-ausente.png)
+![Login senha ausente](https://raw.githubusercontent.com/victorsampaio12/FamilyCare/main/login-senha-ausente.png)
 
 ---
 
@@ -58,7 +58,7 @@
 
 **Resultado esperado:** 401 — Credenciais inválidas
 
-![Login credenciais erradas](https://raw.githubusercontent.com/victorsampaio12/FamilyCare/main/docs/imgs/login-credenciais-erradas.png)
+![Login credenciais erradas](https://raw.githubusercontent.com/victorsampaio12/FamilyCare/main/login-credenciais-erradas.png)
 
 ---
 
@@ -73,4 +73,4 @@
 
 **Resultado esperado:** 200 — Login realizado com sucesso
 
-![Login sucesso](https://raw.githubusercontent.com/victorsampaio12/FamilyCare/main/docs/imgs/login-sucesso.png)
+![Login sucesso](https://raw.githubusercontent.com/victorsampaio12/FamilyCare/main/login-sucesso.png)
