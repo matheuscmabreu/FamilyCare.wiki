@@ -25,31 +25,31 @@ robot --outputdir tests/robot/results tests/robot/login.robot
 
 ### CT01 — Login com credenciais válidas
 
-**Resultado esperado:** Redirecionado para o Dashboard com texto "Olá"
-**Resultado obtido:** Redirecionado para o Dashboard com texto "Olá"
+**Resultado esperado:** Redirecionado para o Dashboard com texto "Olá"  
+**Resultado obtido:** Redirecionado para o Dashboard com texto "Olá"  
 **Status:** ✅ Aprovado
 
-![Login sucesso](https://raw.githubusercontent.com/victorsampaio12/FamilyCare/main/ui-login-sucesso.png)
+![CT01 - Dashboard após login](https://raw.githubusercontent.com/victorsampaio12/FamilyCare/main/tests/robot/results/selenium-screenshot-1.png)
 
 ---
 
 ### CT02 — Login com email não cadastrado
 
-**Resultado esperado:** Mensagem "E-mail ou senha incorretos."
-**Resultado obtido:** Mensagem "E-mail ou senha incorretos."
+**Resultado esperado:** Mensagem "E-mail ou senha incorretos."  
+**Resultado obtido:** Mensagem "E-mail ou senha incorretos."  
 **Status:** ✅ Aprovado
 
-![Login email inválido](https://raw.githubusercontent.com/victorsampaio12/FamilyCare/main/login-email-invalido.png)
+![CT02 - Mensagem de erro](https://raw.githubusercontent.com/victorsampaio12/FamilyCare/main/tests/robot/results/selenium-screenshot-6.png)
 
 ---
 
 ### CT03 — Login com senha incorreta
 
-**Resultado esperado:** Mensagem "E-mail ou senha incorretos."
-**Resultado obtido:** Mensagem "E-mail ou senha incorretos."
+**Resultado esperado:** Mensagem "E-mail ou senha incorretos."  
+**Resultado obtido:** Mensagem "E-mail ou senha incorretos."  
 **Status:** ✅ Aprovado
 
-![Login credenciais erradas](https://raw.githubusercontent.com/victorsampaio12/FamilyCare/main/login-credenciais-erradas.png)
+![CT03 - Mensagem de erro](https://raw.githubusercontent.com/victorsampaio12/FamilyCare/main/tests/robot/results/selenium-screenshot-6.png)
 
 ---
 
