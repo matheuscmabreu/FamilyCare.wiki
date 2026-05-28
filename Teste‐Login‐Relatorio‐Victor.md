@@ -19,7 +19,7 @@
 
 **Resultado esperado:** 400 — Email inválido  
 **Resultado obtido:** 400 — Email inválido  
-**Status:** ✅ Aprovado
+**Status:** Aprovado
 
 ![Login email inválido](https://raw.githubusercontent.com/victorsampaio12/FamilyCare/main/login-email-invalido.png)
 
