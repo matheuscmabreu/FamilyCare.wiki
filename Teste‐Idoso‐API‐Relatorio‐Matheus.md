@@ -19,7 +19,7 @@
 
 **Resultado esperado:** 201 — Idoso cadastrado com sucesso
 **Resultado obtido:** 201 — Idoso cadastrado com sucesso
-**Status:** ✅ Aprovado
+**Status:** Aprovado
 <img width="918" height="835" alt="image" src="https://github.com/user-attachments/assets/f56a89d1-cd51-4ed7-85d6-6cf02bb507fd" />
 
 
@@ -29,7 +29,7 @@
 
 **Resultado esperado:** 400 — Nome obrigatório
 **Resultado obtido:** 400 — Nome obrigatório
-**Status:** ✅ Aprovado
+**Status:** Aprovado
 <img width="918" height="835" alt="image" src="https://github.com/user-attachments/assets/884e4124-de22-4e19-944c-f0008716c1fe" />
 
 
@@ -39,7 +39,7 @@
 
 **Resultado esperado:** 400 — Data de nascimento obrigatória
 **Resultado obtido:** 400 — Data de nascimento obrigatória
-**Status:** ✅ Aprovado
+**Status:** Aprovado
 <img width="918" height="835" alt="image" src="https://github.com/user-attachments/assets/f03410ae-f213-4285-b3f9-63b0c15755c6" />
 
 
@@ -49,7 +49,7 @@
 
 **Resultado esperado:** 400 — Data de nascimento inválida
 **Resultado obtido:** 400 — Data de nascimento inválida
-**Status:** ✅ Aprovado
+**Status:** Aprovado
 <img width="918" height="835" alt="image" src="https://github.com/user-attachments/assets/ceda4628-0618-42c0-960a-3c1e4697510d" />
 
 ---
@@ -58,7 +58,7 @@
 
 **Resultado esperado:** 400 — Data de nascimento não pode estar no futuro
 **Resultado obtido:** 400 — Data de nascimento não pode estar no futuro
-**Status:** ✅ Aprovado
+**Status:** Aprovado
 <img width="918" height="835" alt="image" src="https://github.com/user-attachments/assets/0594b82e-af2a-4c95-9459-43879140bb5c" />
 
 ---

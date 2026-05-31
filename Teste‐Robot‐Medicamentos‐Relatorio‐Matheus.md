@@ -27,7 +27,7 @@ robot --outputdir tests/robot/results/medicamentos tests/robot/medicamentos.robo
 
 **Resultado esperado:** Redirecionado para `/medicamentos/` com mensagem "cadastrado"
 **Resultado obtido:** Redirecionado para `/medicamentos/` com mensagem "cadastrado"
-**Status:** ✅ Aprovado
+**Status:** Aprovado
 
 **Colocar o print:** tela de listagem de medicamentos após o cadastro (mensagem verde de sucesso + "Dipirona" na lista)
 
@@ -37,7 +37,7 @@ robot --outputdir tests/robot/results/medicamentos tests/robot/medicamentos.robo
 
 **Resultado esperado:** Cadastro bloqueado; permanece na tela de cadastro
 **Resultado obtido:** Cadastro bloqueado; permanece na tela de cadastro
-**Status:** ✅ Aprovado
+**Status:** Aprovado
 
 **Colocar o print:** tela `/medicamentos/novo` com o aviso do navegador "Preencha este campo" no campo Nome
 
@@ -47,7 +47,7 @@ robot --outputdir tests/robot/results/medicamentos tests/robot/medicamentos.robo
 
 **Resultado esperado:** Cadastro bloqueado; permanece na tela de cadastro
 **Resultado obtido:** Cadastro bloqueado; permanece na tela de cadastro
-**Status:** ✅ Aprovado
+**Status:** Aprovado
 
 **Colocar o print:** tela `/medicamentos/novo` com o aviso do navegador "Preencha este campo" no campo Data de início
 

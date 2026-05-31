@@ -27,7 +27,7 @@ robot --outputdir tests/robot/results/idosos tests/robot/idosos.robot
 
 **Resultado esperado:** Mensagem "cadastrado com sucesso" e nome na listagem
 **Resultado obtido:** Mensagem "cadastrado com sucesso" e nome na listagem
-**Status:** ✅ Aprovado
+**Status:** Aprovado
 
 **Colocar o print:** tela de listagem de idosos após o cadastro (mensagem verde de sucesso + "Joaquim Pereira" na lista)
 
@@ -37,7 +37,7 @@ robot --outputdir tests/robot/results/idosos tests/robot/idosos.robot
 
 **Resultado esperado:** Cadastro bloqueado; permanece na tela de cadastro
 **Resultado obtido:** Cadastro bloqueado; permanece na tela de cadastro
-**Status:** ✅ Aprovado
+**Status:** Aprovado
 
 **Colocar o print:** tela `/idosos/novo` com o aviso do navegador "Preencha este campo" no campo Nome
 
@@ -47,7 +47,7 @@ robot --outputdir tests/robot/results/idosos tests/robot/idosos.robot
 
 **Resultado esperado:** Cadastro bloqueado; permanece na tela de cadastro
 **Resultado obtido:** Cadastro bloqueado; permanece na tela de cadastro
-**Status:** ✅ Aprovado
+**Status:** Aprovado
 
 **Colocar o print:** tela `/idosos/novo` com o aviso do navegador "Preencha este campo" no campo Data de nascimento
 
