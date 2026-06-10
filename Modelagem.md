@@ -10,8 +10,8 @@ Esta página reúne os links para todos os casos de teste modelados do projeto F
  
 | ID | Título | Teste Ref. | Requisito / Falha |
 |----|--------|:----------:|:------------------:|
-| CT-PE-01 | [Cadastro de filho com dados válidos e inválidos](CT-PE-01) | T1 | R1 |
-| CT-PE-02 | [Alerta de medicamento com horários válidos e inválidos](CT-PE-02) | TF2 | F2 |
+| CT-PE-01 | [Cadastro de filho com dados válidos e inválidos](https://github.com/matheuscmabreu/FamilyCare/wiki/CT%E2%80%90PE%E2%80%9001) | T1 | R1 |
+| CT-PE-02 | [Alerta de medicamento com horários válidos e inválidos](https://github.com/matheuscmabreu/FamilyCare/wiki/CT%E2%80%90PE%E2%80%9002) | TF2 | F2 |
  
 ## Análise de Valor de Borda
  
