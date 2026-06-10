@@ -24,6 +24,6 @@ Esta página reúne os links para todos os casos de teste modelados do projeto F
  
 | ID | Título | Teste Ref. | Requisito / Falha |
 |----|--------|:----------:|:------------------:|
-| CT-TD-01 | [Geração de relatório de handoff na troca de turno](CT-TD-01) | T5 / TF4 | R5 / F4 |
-| CT-TD-02 | [Validação de cadastro de medicamento com interação](CT-TD-02) | TF5 | F5 |
+| CT-TD-01 | [Geração de relatório de handoff na troca de turno](https://github.com/matheuscmabreu/FamilyCare/wiki/CT%E2%80%90TD%E2%80%9001) | T5 / TF4 | R5 / F4 |
+| CT-TD-02 | [Validação de cadastro de medicamento com interação](https://github.com/matheuscmabreu/FamilyCare/wiki/CT%E2%80%90TD%E2%80%9002) | TF5 | F5 |
  
