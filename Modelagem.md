@@ -17,8 +17,8 @@ Esta página reúne os links para todos os casos de teste modelados do projeto F
  
 | ID | Título | Teste Ref. | Requisito / Falha |
 |----|--------|:----------:|:------------------:|
-| CT-AVB-01 | [Limites de cobertura na escala de revezamento](CT-AVB-01) | T2 | R2 |
-| CT-AVB-02 | [Timeout de confirmação de medicamento nos limites](CT-AVB-02) | TF3 | F3 |
+| CT-AVB-01 | [Limites de cobertura na escala de revezamento](https://github.com/matheuscmabreu/FamilyCare/wiki/CT%E2%80%90AVB%E2%80%9001) | T2 | R2 |
+| CT-AVB-02 | [Timeout de confirmação de medicamento nos limites](https://github.com/matheuscmabreu/FamilyCare/wiki/CT%E2%80%90AVB%E2%80%9002) | TF3 | F3 |
  
 ## Tabela de Decisão
  
